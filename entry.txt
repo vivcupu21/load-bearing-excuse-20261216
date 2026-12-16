@@ -1,0 +1,1 @@
+I did label it TEMPORARY in all caps, but billing, retries and the dashboard now rely on its timestamps being wrong in exactly that way — removing it is the outage.
